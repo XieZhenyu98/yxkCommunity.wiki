@@ -5,4 +5,6 @@
 
 ![直接对数据进行持久化](https://img-blog.csdnimg.cn/20210309193124515.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM5MzU2OTA0,size_16,color_FFFFFF,t_70)
 
-&emsp;&emsp;第二种则是利用点赞的业务特征来扔到redis中，然后异步刷回mysql对数据进行持久化，如图3所示。
+&emsp;&emsp;第二种则是利用点赞的业务特征来（点赞数为不重要的数据，可以接受数据的丢失）扔到redis中，然后异步刷回mysql对数据进行持久化，如图3所示。
+
+![异步更新MySQL](https://img-blog.csdnimg.cn/20210310110504575.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM5MzU2OTA0,size_16,color_FFFFFF,t_70)
