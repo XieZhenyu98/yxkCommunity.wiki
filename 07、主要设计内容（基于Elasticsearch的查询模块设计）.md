@@ -13,3 +13,5 @@
 &emsp;&emsp;而使用Elasticsearch之后，就不会太过于关注分词的问题，因为Elasticsearch支持中文分词插件，很好的解决了这个问题。这是因为当用户使用Elasticsearch进行搜索时，Elasticsearch就会自动帮他分好词了。比如输入的“学校澡堂”，Elasticsearch就会自动做两件事。第一件，将“学校澡堂”分词成“学校”和“澡堂”，第二件就是查找包含着两个词的文档。
 
 &emsp;&emsp;Elasticsearch还很好的支持相关性搜索，比如当用户搜索“学校澡堂”时，带有“学校澡堂”的信息就比只包含“学校”和“澡堂”的信息排得更靠前。本次设计的Elasticsearch的使用流程图如图7所示。
+
+![Elasticsearch操作流程](https://img-blog.csdnimg.cn/20210310165107368.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM5MzU2OTA0,size_16,color_FFFFFF,t_70)
