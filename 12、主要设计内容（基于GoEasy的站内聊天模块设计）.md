@@ -1,0 +1,2 @@
+### 基于GoEasy的站内聊天模块设计
+&emsp;&emsp;GoEasy实时Web推送，支持后台推送和前台推送两种：后台推送可以选择Java SDK、 Restful API支持所有开发语言；前台推送：JS推送。无论选择哪种方式推送代码都十分简单（10分钟可搞定）。由于它支持websocket 和polling两种连接方式所以兼顾大多数主流浏览器，低版本的IE浏览器也是支持的。另外GoEasy针对前台推送采用OTP (one-time-password)方式加密方式，能有效杜绝他人通过在页面上获取 appkey的方式，进行非法操作,十分安全！GoEasy多机房部署，支持全球推送。
