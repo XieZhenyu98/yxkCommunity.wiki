@@ -12,6 +12,8 @@ web框架：spring boot 2.3.4
 
 数据库：mysql 5.7
 
+数据源：Druid 1.1.12
+
 K/V库：redis 6.2.0
 
 大数据存储：Elasticsearch 7.7
