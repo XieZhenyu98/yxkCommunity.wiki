@@ -4,26 +4,26 @@ Welcome to the yxkCommunity wiki!
 
 ### 技术栈
 
-编程语言：java1.8
+编程语言：java 1.8
 
-web框架：spring boot 1.4.4
+web框架：spring boot 2.3.4
 
-前端框架：vue3.0
+前端框架：vue 3.0
 
-数据库：mysql5.7
+数据库：mysql 5.7
 
-K/V库：redis5.0.4
+K/V库：redis 6.2.0
 
-大数据存储：Elasticsearch6.8
+大数据存储：Elasticsearch 7.7
 
-ORM组件：mybatis3.2.8
+ORM组件：mybatis 2.1.3
 
-定时任务工具：Quartz2.3.0
+定时任务工具：Quartz 2.3.0
 
-数据库工具：flyway3.2.0
+数据库工具：flyway 6.4.4
 
-api文档工具：swagger2.9.2
+api文档工具：swagger 2.6.1
 
-容器部署：docker19.03.5
+容器部署：docker 19.03.5
 
-开发IDE: idea2020.1.3
+开发IDE: idea 2020.1.3
