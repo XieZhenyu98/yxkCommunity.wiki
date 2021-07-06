@@ -29,3 +29,5 @@ api文档工具：Swagger 2.6.1
 容器部署：Docker 19.03.5
 
 开发IDE: Idea 2020.1.3
+
+反向代理：Nginx 1.16
